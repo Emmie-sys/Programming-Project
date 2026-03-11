@@ -1,0 +1,6 @@
+# attendance-system/requirements.txt
+Flask==3.0.3
+webauthn==2.5.0
+qrcode[pil]==7.4.2
+Pillow==10.4.0
+cryptography==43.0.3  # FIX: Required by Flask for ssl_context='adhoc' to work properly
